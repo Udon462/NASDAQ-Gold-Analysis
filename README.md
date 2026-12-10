@@ -35,7 +35,7 @@ The original datasets can be downloaded from the following sources:
 
 - [NASDAQ-100 – FRED](https://fred.stlouisfed.org/series/NASDAQ100)
 - [Gold – World Bank](https://www.worldbank.org/en/research/commodity-markets)
-- [S&P 500 – Robert Shiller](https://www.econ.yale.edu/~shiller/data.htm)
+- [S&P 500 – Robert Shiller](https://shillerdata.com/)
 
 For the NASDAQ-100 data, select Monthly frequency and Average aggregation before downloading the CSV file.
 
