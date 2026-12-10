@@ -16,7 +16,8 @@ How do the NASDAQ-100 and gold differ in terms of returns and risks, particularl
 **Data Sources**
 - NASDAQ-100: Federal Reserve Economic Data (FRED)
 - Gold: World Bank Commodity Markets Data
-- Time period: January 2010 – October 2026
+- S&P 500: Robert Shiller's Historical Stock Market Data
+- Time period: January 2010 – October 2026 (target study period)
 - Frequency: Monthly average prices
 
   
@@ -29,8 +30,8 @@ How do the NASDAQ-100 and gold differ in terms of returns and risks, particularl
 
   
 **Future Research**
-- Incorporate S&P 500 returns to identify market downturns.
-- Examine correlations between the two assets during different market conditions.
+- Compare NASDAQ-100 and gold returns during market downturns, defined as months with negative S&P 500 returns.
+- Examine correlations between the two assets under different market conditions.
 - Explore additional explanatory variables through multivariate regression.
 
 
