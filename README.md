@@ -1,15 +1,15 @@
 NASDAQ-100 vs. Gold: Returns and Risk Analysis
 
 
-**Project Overview**
+**Project Overview**:
 This project compares the historical returns and risks of the NASDAQ-100 and gold from January 2010 to October 2026.
 
 
-**Research Motivation**
+**Research Motivation**:
 With a background in economics and quantitative methods, I am interested in understanding how different assets perform under changing market conditions and whether gold can serve as a hedge against stock market risk.
 
 
-**Research Question**
+**Research Question**:
 How do the NASDAQ-100 and gold differ in terms of returns and risks, particularly during market downturns?
 
 
@@ -34,5 +34,5 @@ How do the NASDAQ-100 and gold differ in terms of returns and risks, particularl
 - Explore additional explanatory variables through multivariate regression.
 
 
-**Project Status**
+**Project Status**:
 Ongoing research project.
