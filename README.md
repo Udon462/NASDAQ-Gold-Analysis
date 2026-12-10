@@ -4,11 +4,6 @@
 
 This project compares the historical returns and risks of the NASDAQ-100 and gold from January 2010 to October 2026, with a focus on their performance during market downturns.
 
-## Research Motivation
-
-I majored in Economics and minored in Business Administration in college. As someone who recently started investing in the Chinese stock market, I became interested in the U.S. stock market and its influence on global markets.
-
-I often see discussions about investing in the NASDAQ-100 for long-term growth. At the same time, I have concerns about market risk and want to understand whether gold can provide some protection when the stock market goes down.
 
 ## Research Question
 
