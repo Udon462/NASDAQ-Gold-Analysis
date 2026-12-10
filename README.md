@@ -4,7 +4,6 @@
 
 This project compares the historical returns and risks of the NASDAQ-100 and gold from January 2010 to October 2026, with a focus on their performance during market downturns.
 
-
 ## Research Question
 
 How do the returns and risks of the NASDAQ-100 and gold compare from January 2010 to October 2026, especially during market downturns?
@@ -35,6 +34,8 @@ The original datasets can be downloaded from the following sources:
 For the NASDAQ-100 data, select Monthly frequency and Average aggregation before downloading the CSV file.
 
 For gold, download the historical monthly commodity prices workbook from the World Bank.
+
+For the S&P 500, download the historical stock market data from Robert Shiller's website.
 
 The raw datasets are not included in this repository due to data licensing considerations.
 
@@ -78,7 +79,7 @@ The NASDAQ-100 had stronger long-term growth and higher monthly volatility. Gold
 
 The values in this table represent average monthly returns.
 
-Gold's average return remained relatively stable across the two market conditions. The NASDAQ-100 performed much better when the stock market was rising or unchanged and experienced larger losses when the market declined.
+Gold's average return remained relatively stable across the two market conditions. The NASDAQ-100 performed much better when the stock market was rising or unchanged and experienced losses on average when the market declined.
 
 ### Correlation
 
@@ -94,7 +95,9 @@ The descriptive results support all three hypotheses.
 
 ## Investment Value Comparison
 
-To make the results easier to understand, I assumed an initial investment of $1 million in each asset in January 2010 and held both investments until October 2026 without adding or withdrawing money.
+For illustration purposes, this analysis assumes a hypothetical investment of $1 million in each asset in January 2010, held until October 2026 without additional contributions or withdrawals.
+
+The amounts below are simulated using historical price data and do not represent actual investments.
 
 | Indicator | NASDAQ-100 | Gold |
 |---|---:|---:|
@@ -110,26 +113,28 @@ At the end of the study period, the NASDAQ-100 investment was worth approximatel
 
 ## Practical Implications
 
-I think the NASDAQ-100 has a clear advantage in long-term asset growth based on the period studied. An investor who held only gold during this period would have missed out on a large amount of potential growth.
+The NASDAQ-100 had a clear advantage in long-term asset growth during the study period. An investor who held only gold would have missed out on a large amount of potential growth.
 
-However, investors also need to consider whether they can handle large losses along the way. In the $1 million investment example, the NASDAQ-100 experienced a decline of approximately $2.72 million from a previous peak. A decline of this size could make it difficult for an individual investor to continue holding the investment, even when the remaining asset value is still above the initial investment.
+As an investment grows, the amount of money exposed to market risk also increases. In the hypothetical investment example, the NASDAQ-100 experienced a decline of approximately $2.72 million from a previous peak. I think many individual investors would find such a large decline difficult to accept, even if their investment was still profitable.
 
-I also think the risk of investing in gold deserves more attention. Its maximum percentage drawdown reached 39.28%, and the drawdown chart shows that gold remained below a previous peak for several years. Investors who buy gold at a high price may need to wait a long time to recover their losses.
+Investors should therefore consider both percentage losses and dollar losses when evaluating their ability to handle investment risk.
+
+Gold also has its own risks. Its maximum percentage drawdown reached 39.28%, and the drawdown chart shows that gold remained below a previous peak for several years. Investors who buy gold at a high price may need to wait a long time to recover their losses.
 
 The main advantage I see in gold is its performance during stock market downturns. Its average monthly return changed very little between the two market conditions, and its overall correlation with the NASDAQ-100 was close to zero.
 
-For this reason, I think adding gold to a stock portfolio is worth exploring. The most important question for me is how much long-term return an investor would need to give up to reduce potential losses. The best balance will depend on the investor's financial goals and ability to handle risk.
+These findings provide a reason to study the two assets as part of the same portfolio. The question I want to explore further is how much long-term return an investor would need to give up to reduce potential losses.
 
 ## Limitations
 
-- This study uses monthly average prices, which may not capture large price changes within a month.
-- The analysis does not account for dividends, transaction costs, taxes, or inflation.
+- Monthly average prices may miss large price changes within a month.
+- The analysis excludes dividends, transaction costs, taxes, and inflation.
 - The investment values are hypothetical and based on historical price changes.
 - Maximum percentage drawdowns and maximum dollar drawdowns may occur at different times.
 - Statistical significance has not yet been tested.
 - The results may differ if a different starting date or study period is used.
 
-Historical data can help investors understand risk and form expectations about the future. It cannot accurately predict future market performance.
+Historical data can help investors understand investment risk and form expectations about the future. Future returns remain uncertain.
 
 ## Future Research
 
@@ -164,3 +169,4 @@ I would also like to include other factors, such as interest rates and inflation
 ## Project Status
 
 Ongoing research project.
+
