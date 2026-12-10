@@ -1,4 +1,4 @@
-NASDAQ-100 vs. Gold: Returns and Risk Analysis
+**NASDAQ-100 vs. Gold: Returns and Risk Analysis**
 
 
 **Project Overview**:
