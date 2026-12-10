@@ -1,5 +1,6 @@
 NASDAQ-100 vs. Gold: Returns and Risk Analysis
 
+
 **Project Overview**
 This project compares the historical returns and risks of the NASDAQ-100 and gold from January 2010 to October 2026.
 
@@ -14,7 +15,7 @@ How do the NASDAQ-100 and gold differ in terms of returns and risks, particularl
 - Gold: World Bank Commodity Markets Data
 - Time period: January 2010 – October 2026
 - Frequency: Monthly average prices
-- 
+  
 **Methodology**
 - Descriptive statistics
 - Cumulative return analysis
